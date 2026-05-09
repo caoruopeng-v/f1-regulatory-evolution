@@ -1,0 +1,25 @@
+project:
+  type: website  # 告诉Quarto：这是一个网站项目
+
+website:
+  title: "F1"  # 网站标题（浏览器标签页会显示）
+  navbar:  # 顶部导航栏设置
+    left:  # 导航栏左侧的选项
+      - href: index.qmd  # 链接到主页（index.qmd）
+        text: Home       # 导航栏上显示的文字是“Home”
+      - href: about.qmd  # 链接到about.qmd页面
+        text: About      # 导航栏上显示的文字是“About”
+
+format:  # 页面格式设置（HTML网页）
+  html:
+    theme: dark  # 使用Quarto自带的深色主题，和F1黑底更搭
+    css: styles.css  # 加载我们自定义的F1样式表（后面会写）
+    toc: true  # 显示页面目录（右侧悬浮目录，方便读者跳转章节）
+    toc-depth: 3  # 目录显示到3级标题
+    toc_float: true  # 目录悬浮在页面右侧，滚动时不会消失
+    self-contained: true  # 把所有资源（图片、CSS）打包进HTML，方便分享
+    code-fold: show  # 代码块默认展开，也可以改成`true`让它默认折叠
+    code-tools: true  # 给代码块加复制、运行按钮
+
+jupyter: r  # 指定用R语言运行代码块
+editor: visual  # 可选：开启可视化编辑模式，方便排版文字
